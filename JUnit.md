@@ -49,3 +49,5 @@ pues al momento de hacer la prueba el programa nos dirá específicamente donde 
 [Curso de Especialista en Aplicaciones y Servicios Web con Java Enterprise](http://www.jtech.ua.es/j2ee/publico/lja-2012-13/sesion04-apuntes.html)
 
 [Wikipedia](https://es.wikipedia.org/wiki/JUnit)
+
+[Makigas, primeras pruebas en JUnit](https://www.youtube.com/watch?v=1k22KuD4si0)
