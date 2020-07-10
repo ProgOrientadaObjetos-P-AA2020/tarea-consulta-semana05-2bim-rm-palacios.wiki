@@ -10,8 +10,33 @@
 
 ## Ejemplo
 
+1. Tenemos la clase Operaciones con sus diferentes métodos.
 
+![2](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-rm-palacios/master/2.png)
 
+2.  Luego damos clic derecho en la clase Operaciones, clic en Tools(Herramientas) y damos clic en  Create/UpdateTests (Crear Prueba).
+
+![1](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-rm-palacios/master/1.png)
+
+3. Nos saldrá una ventana que nos dará por defecto el nombre de la clase y donde estará ubicada, además nos marcara una serie de opciones que la dejaremos tal cual.
+
+![3](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-rm-palacios/master/3.png)
+
+4. Nos creará una nueva clase con diferentes métodos de las operaciones antes declaradas.
+
+![4](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-rm-palacios/master/4.png) 
+
+y si declaramos correctamente los parámetros tanto en esta clase de prueba como la clase principal Operaciones no presentaremos errores al momento de ejecutar.
+
+![5](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-rm-palacios/master/5.png)
+
+5. Si en la clase Operaciones tenemos declarado de forma errónea operador como se muestra en la imagen, 
+
+![6](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-rm-palacios/master/6.png)
+
+pues al momento de hacer la prueba el programa nos dirá específicamente donde se encuentra el error, que en este caso seria el testRestar.
+
+![7](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2020/tarea-consulta-semana05-2bim-rm-palacios/master/7.png)
 
 
 
